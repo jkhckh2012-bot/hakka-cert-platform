@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>葉姐客語中高級認證教學平台｜四縣腔輔導班講義</title>
+<meta name="description" content="客語能力中高級認證（四縣腔）輔導班教學平台：含課程重點、題型配分、解題策略、華語直譯對照、拼音排雷、高頻本字、作文範文與隨堂互動練習。">
+<meta property="og:title" content="葉姐客語中高級認證教學平台">
+<meta property="og:description" content="四縣腔輔導班講義｜臺東縣115學年度本土語文教師研習・講師 葉月嬌">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#24456e">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324456e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23f5e9d2' stroke-width='2.2'/%3E%3Cpath d='M32 10V54M10 32H54M16.4 16.4L47.6 47.6M47.6 16.4L16.4 47.6' stroke='%23f5e9d2' stroke-width='1.5' opacity='.8'/%3E%3Ccircle cx='32' cy='32' r='6.5' fill='%23b3365a' stroke='%23f5e9d2' stroke-width='1.8'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  padding:0;
+  width:100%;
+  height:100%;
+  height:100dvh;
+  overflow:hidden;
+  background:#1b3557;
+  font-family:"客楷體","HAKKAkai ","HAKKAkai","標楷體","Noto Serif TC",serif;
+}
+#appFrame{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  height:100dvh;
+  border:0;
+  display:block;
+  background:#edf1f6;
+}
+#loader{
+  position:fixed;
+  inset:0;
+  z-index:10;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  padding:24px;
+  text-align:center;
+  color:#fff;
+  background:linear-gradient(135deg,#1b3557 0%,#24456e 56%,#2c5382 100%);
+  transition:opacity .35s ease,visibility .35s ease;
+}
+#loader.done{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+.umbrella{
+  width:64px;
+  height:64px;
+  animation:spin 7s linear infinite;
+}
+@keyframes spin{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(360deg)}
+}
+.ld-title{
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:.08em;
+}
+.ld-sub{
+  font-size:15px;
+  opacity:.86;
+}
+#fallback{
+  display:none;
+  margin-top:8px;
+  padding:9px 18px;
+  border-radius:8px;
+  border:1.5px solid rgba(255,255,255,.75);
+  color:#fff;
+  text-decoration:none;
+  font-size:15px;
+  background:rgba(179,54,90,.85);
+}
+#fallback.show{display:inline-block}
+</style>
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite">
+  <svg class="umbrella" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <circle cx="32" cy="32" r="27" stroke="#f5e9d2" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="32" cy="32" r="22" stroke="#f5e9d2" stroke-width="1.6"/>
+    <path d="M32 10V54M10 32H54M16.4 16.4L47.6 47.6M47.6 16.4L16.4 47.6" stroke="#f5e9d2" stroke-width="1.4" opacity=".85"/>
+    <circle cx="32" cy="32" r="6" fill="#b3365a" stroke="#f5e9d2" stroke-width="1.8"/>
+  </svg>
+  <div class="ld-title">葉姐客語中高級認證教學平台</div>
+  <div class="ld-sub">正在載入講義與隨堂練習，請稍候…</div>
+  <a id="fallback" href="https://script.google.com/macros/s/AKfycbzGKi6azrC51BPIO8vlbOuf8gTzMwgtllhG1X79EbvuIUP4gmC--LqfoksINkMM1SJnSQ/exec">點此直接開啟教學平台</a>
+</div>
+
+<iframe
+  id="appFrame"
+  title="葉姐客語中高級認證教學平台"
+  src="https://script.google.com/macros/s/AKfycbzGKi6azrC51BPIO8vlbOuf8gTzMwgtllhG1X79EbvuIUP4gmC--LqfoksINkMM1SJnSQ/exec"
+  allow="clipboard-read; clipboard-write"
+  allowfullscreen>
+</iframe>
+
+<script>
+(function() {
+  var frame = document.getElementById('appFrame');
+  var loader = document.getElementById('loader');
+  var fb = document.getElementById('fallback');
+  var loaded = false;
+
+  frame.addEventListener('load', function() {
+    loaded = true;
+    loader.classList.add('done');
+  });
+
+  setTimeout(function() {
+    if (!loaded) fb.classList.add('show');
+  }, 8000);
+})();
+</script>
+</body>
+</html>
